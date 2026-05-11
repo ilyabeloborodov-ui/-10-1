@@ -1,0 +1,32 @@
+body{
+    margin: 30px;
+}
+
+button{
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+}
+
+.add-new-btn{
+    background-color: green;
+
+}
+.add-new-btn:hover{
+    background-color: rgb(161, 190, 113);
+}
+
+.search-btn{
+    background-color: rgb(68, 68, 209);
+}
+
+.search-btn:hover{
+    background-color: rgb(125, 125, 197);
+}
+
+ul{
+    list-style: none;
+    font-size: 18px;
+    line-height: 24px;
+}
